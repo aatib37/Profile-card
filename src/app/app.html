@@ -1,0 +1,13 @@
+<div class="Profile-card">
+  <h2>Profile Card</h2>
+  <p><strong>Name : </strong>{{ name }}</p>
+  <p><strong>Age : </strong>{{ age }}</p>
+  <p><strong>Description : </strong>{{ description }}</p>
+
+
+  <h3>Update Profile</h3>
+  <input type="text" placeholder="Enter your name" [(ngModel)]="name">
+  <input type="number" placeholder="Enter your Age" [(ngModel)]="age">
+  <input type="text" placeholder="Enter New Description" [(ngModel)]="description">
+
+</div>
